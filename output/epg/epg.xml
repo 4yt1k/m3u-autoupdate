@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261220233922 +0800">
+<tv date="20261221024336 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -21621,11 +21621,8 @@
 	<programme channel="宁夏卫视" start="20261221070100 +0800" stop="20261221073000 +0800">
 		<title lang="zh">宁夏新闻联播</title>
 	</programme>
-	<programme channel="宁夏卫视" start="20261221073000 +0800" stop="20261221075200 +0800">
+	<programme channel="宁夏卫视" start="20261221073000 +0800" stop="20261221081000 +0800">
 		<title lang="zh">新闻早点到</title>
-	</programme>
-	<programme channel="宁夏卫视" start="20261221075200 +0800" stop="20261221081000 +0800">
-		<title lang="zh">家园(1)</title>
 	</programme>
 	<programme channel="宁夏卫视" start="20261221081000 +0800" stop="20261221082200 +0800">
 		<title lang="zh">国宝时刻(1)</title>
