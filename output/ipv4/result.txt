@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 05:26:28,rtmp://live.gxrb.com.cn/hls/a23$订阅源
+2027-01-01 10:12:58,rtmp://live.gxrb.com.cn/hls/a23$订阅源
 
 📡卫视频道,#genre#
 广西卫视,rtmp://live.gxrb.com.cn/hls/a23$订阅源
